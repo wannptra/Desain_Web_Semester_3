@@ -8,6 +8,7 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   </head>
 
   <style>
@@ -67,6 +68,10 @@
       margin-top: 0;
     }
 
+    .samping p {
+      text-align: justify;
+    }
+
     .tengah {
       margin-left: 200px;
       margin-bottom: 10px;
@@ -79,6 +84,34 @@
       text-align: center;
       margin-top: 10px;
       border-top: 5px solid #4d5246;
+    }
+
+    @media screen and (max-width: 576px) {
+      body {
+        width: 100%;
+      }
+
+      .samping {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+        border-right: none;
+        padding-right: 0;
+        margin-bottom: 10px;
+        border-bottom: 5px solid #4d5246;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+      }
+
+      .tengah {
+        margin-left: 0;
+      }
+    }
+
+    @media screen and (max-width: 1200px) {
+      body {
+        width: 100%;
+      }
     }
   </style>
 
@@ -127,7 +160,7 @@
     </div>
 
     <div class="kaki">
-      <p><b>Terima kasih telah berkunjung!</b></p>
+      <p><b>Terima kasih telah mengunjungi website saya.</b></p>
     </div>
   </body>
 </html>
